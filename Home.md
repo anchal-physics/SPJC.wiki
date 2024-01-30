@@ -39,7 +39,7 @@ A strong resilient journal club culture is only possible if all of us pitch in a
 * Alternatively, add your name, and email to "List" worksheet on this [spreadsheet](https://docs.google.com/spreadsheets/d/1KmEEiQ46yR6HhX2gQpJYaLoALkdxo9E-Cwxh4bhMjaA/edit?usp=sharing). Please ensure you increment the order column when adding your name.
 
 ### To swap your turn
-* Go to your turn row in the "Schedule" worksheet on this [spreadsheet](https://docs.google.com/spreadsheets/d/1KmEEiQ46yR6HhX2gQpJYaLoALkdxo9E-Cwxh4bhMjaA/edit?usp=sharing) and change your name to the name of the person you are swapping with. You'll have to add their name as it apppears on the "List" worksheet. 
+* Go to your turn row in the "Schedule" worksheet on this [spreadsheet](https://docs.google.com/spreadsheets/d/1KmEEiQ46yR6HhX2gQpJYaLoALkdxo9E-Cwxh4bhMjaA/edit?usp=sharing) and change your name to the name of the person you are swapping with.
 * Also edit the entry where their name appears to replace with your own name to complete the swap otherwise that person will get 2 turns in a single cycle.
 
 ## Why should someone decide to join?
