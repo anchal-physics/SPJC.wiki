@@ -58,5 +58,5 @@ Here, we'll list all the past discussions.
 |------|------|------|------|------|------|------|
 |01/16/2024 |Shira |Magnetic control of tokamak plasmas through deep reinforcement learning |https://www.nature.com/articles/s41586-021-04301-9 | | | 7 |
 |01/23/2024 |Quinn |Quiescent Double Barrier Regime in the DIII-D Tokamak |https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.86.4544 | | | 6 |
-|01/30/2024 |Anchal |Demonstration of improvement in the signal-to-noise ratio of Thomson scattering signal obtained by using a multi-pass optical cavity on the Tokyo Spherical Tokamak-2 |https://doi.org/10.1063/1.4891707 | | [Companion Paper](https://doi.org/10.1063/1.4878260) |  |
+|01/30/2024 |Anchal |Demonstration of improvement in the signal-to-noise ratio of Thomson scattering signal obtained by using a multi-pass optical cavity on the Tokyo Spherical Tokamak-2 |https://doi.org/10.1063/1.4891707 | | [Companion Paper](https://doi.org/10.1063/1.4878260) | 4 |
 
