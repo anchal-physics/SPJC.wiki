@@ -33,6 +33,8 @@ A strong resilient journal club culture is only possible if all of us pitch in a
 
 [Current roster of participants and information on their planned turns](https://docs.google.com/spreadsheets/d/1KmEEiQ46yR6HhX2gQpJYaLoALkdxo9E-Cwxh4bhMjaA/edit?usp=sharing)
 
+This link gives restricted access only. If you do not have access, use the request access option to get access. Whoever is in charge of maintaining this system will grant you access.
+
 ### To get added
 * Please email guptaa@fusion.gat.com to get added to the roster.
 * You'll get weekly emails for the paper we are discussing and reminders for when it is your turn to present.
