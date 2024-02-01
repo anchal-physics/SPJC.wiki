@@ -29,7 +29,7 @@ Here are some more concrete rules:
 
 A strong resilient journal club culture is only possible if all of us pitch in and make it a nice experience for everyone. That should be the goal in mind whenever we come to these meetings.
 
-## How to get added or swap your turn
+## How to get added or swap your turn or take a break
 
 [Current roster of participants and information on their planned turns](https://docs.google.com/spreadsheets/d/1KmEEiQ46yR6HhX2gQpJYaLoALkdxo9E-Cwxh4bhMjaA/edit?usp=sharing)
 
@@ -41,6 +41,10 @@ A strong resilient journal club culture is only possible if all of us pitch in a
 ### To swap your turn
 * Go to your turn row in the "Schedule" worksheet on this [spreadsheet](https://docs.google.com/spreadsheets/d/1KmEEiQ46yR6HhX2gQpJYaLoALkdxo9E-Cwxh4bhMjaA/edit?usp=sharing) and change your name to the name of the person you are swapping with.
 * Also edit the entry where their name appears to replace with your own name to complete the swap otherwise that person will get 2 turns in a single cycle.
+
+### To take a break
+* If a holiday is occuring on the scheduled date or if everyone is collectively deciding to take a break on some day, please add the word break on that date's row in "Schedule" worksheet on this [spreadsheet](https://docs.google.com/spreadsheets/d/1KmEEiQ46yR6HhX2gQpJYaLoALkdxo9E-Cwxh4bhMjaA/edit?usp=sharing).
+* This will introduce a phase lag to the next calculations automatically.
 
 ## Why should someone decide to join?
 
