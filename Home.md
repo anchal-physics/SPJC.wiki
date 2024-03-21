@@ -66,6 +66,10 @@ Here, we'll list all the past discussions.
 |01/23/2024 |Quinn |Quiescent Double Barrier Regime in the DIII-D Tokamak |https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.86.4544 | | | 6 |
 |01/30/2024 |Anchal |Demonstration of improvement in the signal-to-noise ratio of Thomson scattering signal obtained by using a multi-pass optical cavity on the Tokyo Spherical Tokamak-2 |https://doi.org/10.1063/1.4891707 | | [Companion Paper](https://doi.org/10.1063/1.4878260) | 4 |
 |02/06/2024 |Xuan | Blind Analysis in Nuclear and Particle Physics |https://doi.org/10.1146/annurev.nucl.55.090704.151521 | | [Companion Paper](https://doi.org/10.48550/arXiv.physics/0312102) | 7 |
+|02/13/2024 | Andrew | Data-driven profile prediction for DIII-D | https://doi.org/10.1088/1741-4326/abe08d | | | - |
 |02/20/2024 |Xuan | Review of Commercial Nuclear Fusion Projects |https://doi.org/10.3389/fenrg.2023.1157394 | | | 5 |
+|02/27/2024 |Jessica | SPARC as a platform to advance tokamak science | https://doi.org/10.1063/5.0162457 | | | - |
+|03/05/2024 |Nandini | Prototype tests of the electromagnetic particle injector-2 for fast time response disruption mitigation in tokamaks | https://doi.org/10.1088/1741-4326/ac30ca| | | - |
+|03/12/2024 |Andy | Magnetic diagnostic system of the DIII-D tokamak | https://doi.org/10.1063/1.2166493 | | | - |
 |03/19/2024 | Hiro | NSTX-U research advancing the physics of spherical tokamaks|https://doi.org/10.1088/1741-4326/ad3092| | | 7 |
 
