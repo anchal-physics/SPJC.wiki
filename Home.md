@@ -31,6 +31,12 @@ Here are some more concrete rules:
 
 A strong resilient journal club culture is only possible if all of us pitch in and make it a nice experience for everyone. That should be the goal in mind whenever we come to these meetings.
 
+### Attendance requirements
+
+There is no hard requirement for attendance but it is frowned upon to not show up in less than 30% of the meetings. We all have research duties and goals and it is understandable that you might not be able to come every single time or would not be interested in reading a particular paper. But often, you learn a lot from a paper you are not sure about because you will never know what you don't know, so the best practice is to keep trying to attend as much as you can, also to keep the spirits up and support the discussion for whoever picked up the paper that week.
+
+**Caution:** If you fail to swap your moderation turn and do not send a paper to read on your turn more than once, you would be removed from the club.
+
 ## How to get added or swap your turn or take a break
 
 [Current roster of participants and information on their planned turns](https://docs.google.com/spreadsheets/d/1KmEEiQ46yR6HhX2gQpJYaLoALkdxo9E-Cwxh4bhMjaA/edit?usp=sharing)
