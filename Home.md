@@ -1,6 +1,8 @@
 # Student-Postdoc Journal Club
 
-_Starting 16th January 2024, we'll meet every week on Tuesday from 2 pm to 3pm at AIL 13-530 to discuss a journal paper or conference proceeding._
+_Re-starting 7th January 2025, we'll meet every week on Tuesday from 2 pm to 3pm at AIL 13-530 to discuss a journal paper or conference proceeding._
+
+_We met 44 times in 2024!_
 
 ## What will happen in the meeting
 Every week, we'll cycle through a list of presenters/moderators.
@@ -58,7 +60,7 @@ This link gives restricted access only. If you do not have access, use the reque
 
 ## History ##
 
-Here, we'll list all the past discussions.
+Here, we'll list all the past discussions. This is incomplete and I would like a ML/AI solution to updating it. I can't really take care of doing this every week.
 
 | Date | Moderator  | Paper title    |  Publisher link   |  Pre-print link   |  Extra notes/remarks   |  Attendance |
 |------|------|------|------|------|------|------|
@@ -72,4 +74,3 @@ Here, we'll list all the past discussions.
 |03/05/2024 |Nandini | Prototype tests of the electromagnetic particle injector-2 for fast time response disruption mitigation in tokamaks | https://doi.org/10.1088/1741-4326/ac30ca| | | - |
 |03/12/2024 |Andy | Magnetic diagnostic system of the DIII-D tokamak | https://doi.org/10.1063/1.2166493 | | | - |
 |03/19/2024 | Hiro | NSTX-U research advancing the physics of spherical tokamaks|https://doi.org/10.1088/1741-4326/ad3092| | | 7 |
-
