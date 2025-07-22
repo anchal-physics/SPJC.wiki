@@ -44,7 +44,7 @@ There is no hard requirement for attendance but it is frowned upon to not show u
 This link gives restricted access only. If you do not have access, use the request access option to get access. Whoever is in charge of maintaining this system will grant you access.
 
 ### To get added
-* Please email guptaa@fusion.gat.com to get added to the roster.
+* Please email Sophie(gornosd@fusion.gat.com) and KyuBeen(kwonk@fusion.gat.com) to get added to the roster.
 * You'll get weekly emails for the paper we are discussing and reminders for when it is your turn to present.
 * Alternatively, add your name, and email to "List" worksheet on this [spreadsheet](https://docs.google.com/spreadsheets/d/1KmEEiQ46yR6HhX2gQpJYaLoALkdxo9E-Cwxh4bhMjaA/edit?usp=sharing). Please ensure you increment the order column when adding your name.
 
